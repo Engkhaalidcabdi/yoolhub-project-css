@@ -1,0 +1,83 @@
+.service_part {
+    background-color: var(--white);
+}
+
+.service-grid {
+    display: grid;
+    /* 3 columns for main service page look normally, adapts to fit */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.service-item {
+    background: var(--white);
+    padding: 40px 30px;
+    border: 1px solid var(--border-color);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.service-item:hover {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-color: transparent;
+    transform: translateY(-5px);
+}
+
+.service-item .icon {
+    font-size: 50px;
+    color: var(--primary-color);
+    margin-bottom: 25px;
+}
+
+.service-item h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.service-item p {
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+.read-more {
+    color: var(--heading-color);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: var(--transition);
+}
+
+.read-more:hover {
+    color: var(--primary-color);
+}
+
+/* CTA (Reusable for bottom of service page) */
+.cta_area {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1589391886645-d51941baf7fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+    color: var(--white);
+    padding: 100px 0;
+    margin-top: 50px;
+}
+
+.cta_content h2 {
+    color: var(--white);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.cta_content p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #ddd;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
